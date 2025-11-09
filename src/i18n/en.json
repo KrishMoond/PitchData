@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "home": "Home",
+    "players": "Players",
+    "teams": "Teams",
+    "compare": "Compare",
+    "plots": "Plots",
+    "guide": "Guide"
+  },
+  "hero": {
+    "title": "Compare Football Players and Teams Across Europe's Top Leagues",
+    "subtitle": "Interactive radars, plots, and insights for data-driven football analysis",
+    "comparePlayers": "Compare Players",
+    "compareTeams": "Compare Teams",
+    "plotTeams": "Plot Teams"
+  },
+  "common": {
+    "search": "Search players, teams, metrics...",
+    "selectPlayer": "Select Player",
+    "selectTeam": "Select Team",
+    "season": "Season",
+    "league": "League",
+    "position": "Position",
+    "download": "Download",
+    "export": "Export",
+    "selectAll": "Select All",
+    "clear": "Clear",
+    "swap": "Swap",
+    "showPercentiles": "Show Percentiles",
+    "showMedian": "Show Median Lines",
+    "minThreshold": "Min. Minutes"
+  },
+  "positions": {
+    "GK": "Goalkeeper",
+    "CB": "Center Back",
+    "FB": "Full Back",
+    "CM": "Central Midfielder",
+    "FW": "Forward",
+    "ST": "Striker"
+  },
+  "metricGroups": {
+    "Physicality": "Physicality",
+    "Defending": "Defending",
+    "Counters": "Counters",
+    "Possession": "Possession",
+    "Attacking": "Attacking",
+    "Goals": "Goals",
+    "Pressing": "Pressing"
+  },
+  "guide": {
+    "title": "How to Read the Visuals",
+    "intro": "This guide explains how to interpret the radar charts, scatter plots, and percentile rankings used throughout FootballStats.",
+    "percentiles": "Understanding Percentiles",
+    "percentilesDesc": "Percentiles scale your performance from 0–100 relative to a cohort (position, league, season). A 90th percentile means the player performs better than 90% of players in that cohort.",
+    "radars": "Reading Radar Charts",
+    "radarsDesc": "Radar charts show multiple metrics at once. Larger polygons indicate better overall performance. Compare two players by looking at where their polygons differ.",
+    "plots": "Understanding XY Plots",
+    "plotsDesc": "Scatter plots show the relationship between two metrics. Teams above and to the right are stronger in both metrics. Median lines help identify above/below-average performers."
+  },
+  "empty": {
+    "noSelection": "No selection yet",
+    "selectLeague": "Select a league to get started",
+    "selectPlayer": "Select at least one player",
+    "selectTeam": "Select at least one team",
+    "addSecondPlayer": "Add a second player to compare"
+  }
+}

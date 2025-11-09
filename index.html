@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <!-- Favicon and Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    
+    <!-- Viewport and Mobile Optimization -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="FootballStats" />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Compare football players and teams across Europe's top leagues with interactive radars, plots, and insights for data-driven football analysis. Get comprehensive statistics for Premier League, La Liga, Bundesliga, Serie A, and Ligue 1." />
+    <meta name="keywords" content="football statistics, soccer stats, player comparison, team analysis, xG, expected goals, football data, radar charts, Premier League, La Liga, Bundesliga, Serie A, Ligue 1, football analytics, soccer analysis" />
+    <meta name="author" content="FootballStats Team" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="7 days" />
+    
+    <!-- Theme and Branding -->
+    <meta name="theme-color" content="#2563EB" />
+    <meta name="msapplication-TileColor" content="#2563EB" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+    
+    <!-- Performance Optimizations -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+    
+    <!-- Font Loading with Performance Optimization -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    
+    <!-- Preload Critical Resources -->
+    <link rel="modulepreload" href="/src/main.tsx" />
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="FootballStats - Interactive Football Analysis & Statistics" />
+    <meta property="og:description" content="Compare football players and teams across Europe's top leagues with interactive radars, plots, and insights for data-driven football analysis." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://footballstats.com" />
+    <meta property="og:image" content="https://footballstats.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="FootballStats" />
+    <meta property="og:locale" content="en_US" />
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@FootballStats" />
+    <meta name="twitter:creator" content="@FootballStats" />
+    <meta name="twitter:title" content="FootballStats - Interactive Football Analysis & Statistics" />
+    <meta name="twitter:description" content="Compare football players and teams across Europe's top leagues with interactive radars, plots, and insights for data-driven football analysis." />
+    <meta name="twitter:image" content="https://footballstats.com/og-image.jpg" />
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "FootballStats",
+      "alternateName": "Football Statistics & Analysis Platform",
+      "description": "Interactive football statistics and analysis platform for comparing players and teams across Europe's top leagues",
+      "url": "https://footballstats.com",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://footballstats.com/search?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "FootballStats",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://footballstats.com/logo.png"
+        }
+      }
+    }
+    </script>
+    
+    <title>FootballStats - Interactive Football Analysis & Statistics</title>
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+      <div style="text-align: center; color: white;">
+        <div style="width: 60px; height: 60px; border: 3px solid rgba(255,255,255,0.3); border-radius: 50%; border-top-color: white; animation: spin 1s ease-in-out infinite; margin: 0 auto 20px;"></div>
+        <h2 style="margin: 0; font-family: 'Inter', sans-serif; font-weight: 600;">FootballStats</h2>
+        <p style="margin: 10px 0 0; opacity: 0.8; font-family: 'Inter', sans-serif;">Loading football analytics...</p>
+      </div>
+    </div>
+    
+    <style>
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+      
+      /* Hide loading screen when React loads */
+      .loaded #loading-screen {
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease-out;
+      }
+    </style>
+    
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    
+    <!-- Remove loading screen when app loads -->
+    <script>
+      window.addEventListener('load', function() {
+        setTimeout(function() {
+          document.body.classList.add('loaded');
+          setTimeout(function() {
+            const loadingScreen = document.getElementById('loading-screen');
+            if (loadingScreen) {
+              loadingScreen.remove();
+            }
+          }, 300);
+        }, 500);
+      });
+    </script>
+  </body>
+</html>

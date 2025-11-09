@@ -1,0 +1,73 @@
+{
+  "groups": {
+    "Physicality": ["aerials_won_pct", "duels_won_pct", "sprints_p90"],
+    "Defending": ["tackles_p90", "interceptions_p90", "pressures_p90"],
+    "Counters": ["xg_chain_p90", "xg_buildup_p90"],
+    "Possession": ["possession_pct", "passes_prog_p90", "prog_carries_p90"],
+    "Attacking": ["shots_p90", "touches_att_3rd_p90", "prog_passes_rcvd_p90"],
+    "Goals": ["goals_p90", "xg_p90", "npxg_p90"],
+    "Pressing": ["pressures_p90"]
+  },
+  "teamGroups": {
+    "Attacking": ["goals_p90", "xg_p90", "shots_p90"],
+    "Defending": ["xga_p90", "ga_p90", "shots_against_p90"],
+    "Possession": ["possession_pct", "passes_prog_p90", "prog_carries_p90"],
+    "Physicality": ["aerials_won_pct", "duels_won_pct"],
+    "Pressing": ["pressures_p90", "tackles_p90", "interceptions_p90"]
+  },
+  "positionPresets": {
+    "GK": ["aerials_won_pct", "duels_won_pct", "passes_prog_p90"],
+    "CB": ["aerials_won_pct", "tackles_p90", "interceptions_p90", "passes_prog_p90", "duels_won_pct"],
+    "FB": ["tackles_p90", "interceptions_p90", "prog_carries_p90", "passes_prog_p90", "touches_att_3rd_p90", "assists_p90"],
+    "CM": ["tackles_p90", "passes_prog_p90", "prog_carries_p90", "touches_att_3rd_p90", "assists_p90", "xg_chain_p90", "xg_buildup_p90"],
+    "FW": ["goals_p90", "xg_p90", "assists_p90", "shots_p90", "prog_carries_p90", "prog_passes_rcvd_p90", "touches_att_3rd_p90"],
+    "ST": ["goals_p90", "xg_p90", "npxg_p90", "shots_p90", "prog_passes_rcvd_p90", "touches_att_3rd_p90", "aerials_won_pct"]
+  },
+  "labels": {
+    "goals_p90": "Goals/90",
+    "xg_p90": "xG/90",
+    "npxg_p90": "npxG/90",
+    "assists_p90": "Assists/90",
+    "shots_p90": "Shots/90",
+    "prog_carries_p90": "Prog. Carries/90",
+    "prog_passes_rcvd_p90": "Prog. Passes Rcvd/90",
+    "touches_att_3rd_p90": "Touches Att 3rd/90",
+    "pressures_p90": "Pressures/90",
+    "aerials_won_pct": "Aerials Won %",
+    "duels_won_pct": "Duels Won %",
+    "sprints_p90": "Sprints/90",
+    "tackles_p90": "Tackles/90",
+    "interceptions_p90": "Interceptions/90",
+    "xg_chain_p90": "xG Chain/90",
+    "xg_buildup_p90": "xG Buildup/90",
+    "possession_pct": "Possession %",
+    "passes_prog_p90": "Prog. Passes/90",
+    "progressive_distance": "Prog. Distance",
+    "xga_p90": "xGA/90",
+    "ga_p90": "Goals Against/90",
+    "shots_against_p90": "Shots Against/90"
+  },
+  "units": {
+    "goals_p90": "per 90",
+    "xg_p90": "per 90",
+    "npxg_p90": "per 90",
+    "assists_p90": "per 90",
+    "shots_p90": "per 90",
+    "prog_carries_p90": "per 90",
+    "prog_passes_rcvd_p90": "per 90",
+    "touches_att_3rd_p90": "per 90",
+    "pressures_p90": "per 90",
+    "aerials_won_pct": "%",
+    "duels_won_pct": "%",
+    "sprints_p90": "per 90",
+    "tackles_p90": "per 90",
+    "interceptions_p90": "per 90",
+    "xg_chain_p90": "per 90",
+    "xg_buildup_p90": "per 90",
+    "possession_pct": "%",
+    "passes_prog_p90": "per 90",
+    "xga_p90": "per 90",
+    "ga_p90": "per 90",
+    "shots_against_p90": "per 90"
+  }
+}
